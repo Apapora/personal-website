@@ -13,7 +13,7 @@
     "postcss": "^8.4.31",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-scripts": "^5.0.1",
+    "react-scripts": "^0.0.0",
     "resolve-url-loader": "^5.0.0",
     "svgo": "^3.0.2"
   },
@@ -50,5 +50,10 @@
   "description": "This is a repo for my personal website files hosted on s3. It uses [Bulma CSS](https://bulma.io/) and [React](https://react.dev/) along with [JSON resumes.](https://jsonresume.org/)",
   "main": "index.js",
   "author": "apapora",
-  "license": "MIT"
+  "license": "MIT",
+  "allowScripts": {
+    "@tsparticles/engine@3.9.1": true,
+    "core-js@3.51.0": true,
+    "core-js-pure@3.51.0": true
+  }
 }
